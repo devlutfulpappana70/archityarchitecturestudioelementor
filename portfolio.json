@@ -1,0 +1,297 @@
+{
+    "version": "0.4",
+    "title": "Portfolio",
+    "type": "page",
+    "metadata": {
+        "template_type": "single-page",
+        "include_in_zip": "1",
+        "elementor_pro_required": null,
+        "wp_page_template": "elementor_header_footer"
+    },
+    "content": [
+        {
+            "id": "12861fd1",
+            "settings": {
+                "gap": "no",
+                "background_background": "classic",
+                "background_image": {
+                    "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/interiors-of-a-modern-living-room-2021-09-01-23-16-10-utc.jpg",
+                    "id": 895,
+                    "alt": "",
+                    "source": "library"
+                },
+                "background_position": "center center",
+                "background_repeat": "no-repeat",
+                "background_overlay_opacity": {
+                    "unit": "px",
+                    "size": 0.6,
+                    "sizes": []
+                },
+                "margin": {
+                    "unit": "px",
+                    "top": "-100",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "padding": {
+                    "unit": "px",
+                    "top": "159",
+                    "right": "0",
+                    "bottom": "159",
+                    "left": "0",
+                    "isLinked": false
+                },
+                "__globals__": {
+                    "background_overlay_color": "globals\/colors?id=accent"
+                },
+                "background_size": "cover",
+                "margin_tablet": {
+                    "unit": "px",
+                    "top": "-67",
+                    "right": 0,
+                    "bottom": "0",
+                    "left": 0,
+                    "isLinked": false
+                },
+                "animation": "fadeIn",
+                "padding_tablet": {
+                    "unit": "px",
+                    "top": "135",
+                    "right": "20",
+                    "bottom": "95",
+                    "left": "20",
+                    "isLinked": false
+                },
+                "padding_mobile": {
+                    "unit": "px",
+                    "top": "125",
+                    "right": "10",
+                    "bottom": "85",
+                    "left": "10",
+                    "isLinked": false
+                }
+            },
+            "elements": [
+                {
+                    "id": "621e81b2",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null,
+                        "_inline_size_mobile": 100
+                    },
+                    "elements": [
+                        {
+                            "id": "44dc2090",
+                            "settings": {
+                                "ekit_heading_title": "Portfolio",
+                                "ekit_heading_sub_title_show": "yes",
+                                "ekit_heading_sub_title": "HOME - PORTFOLIO",
+                                "shadow_text_content": "bussiness",
+                                "ekit_heading_show_seperator": "",
+                                "ekit_heading_title_color": "#000000",
+                                "ekit_heading_title_margin": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "10",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "ekit_heading_focused_title_color": "",
+                                "ekit_heading_focused_title_color_hover": "",
+                                "ekit_heading_focused_title_typography_font_family": "Inter",
+                                "ekit_heading_focused_title_typography_font_size": {
+                                    "unit": "px",
+                                    "size": 14,
+                                    "sizes": []
+                                },
+                                "ekit_heading_focused_title_typography_font_weight": "500",
+                                "ekit_heading_focused_title_secondary_spacing": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "ekit_heading_sub_title_margn": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "__globals__": {
+                                    "ekit_heading_title_color": "globals\/colors?id=primary",
+                                    "ekit_heading_title_typography_typography": "globals\/typography?id=primary",
+                                    "ekit_heading_focused_title_color": "",
+                                    "ekit_heading_focused_title_typography_typography": "",
+                                    "ekit_heading_sub_title_color": "globals\/colors?id=primary",
+                                    "ekit_heading_sub_title_typography_typography": "globals\/typography?id=accent"
+                                },
+                                "ekit_heading_title_align": "text_center",
+                                "_padding": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "ekit_heading_title_tag": "h1",
+                                "ekit_heading_sub_title_tag": "p"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "elementskit-heading",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "5eae3eb9",
+            "settings": {
+                "layout": "full_width",
+                "gap": "no",
+                "animation": "fadeIn"
+            },
+            "elements": [
+                {
+                    "id": "1bb62366",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "1bec23ba",
+                            "settings": {
+                                "wp_gallery": [
+                                    {
+                                        "id": 1101,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/curved-stairs-with-red-banister-2022-03-07-23-51-46-utc.jpg"
+                                    },
+                                    {
+                                        "id": 1102,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/architecture-2022-11-02-16-12-36-utc.jpg"
+                                    },
+                                    {
+                                        "id": 1103,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/architecture-2022-11-02-16-12-58-utc.jpg"
+                                    },
+                                    {
+                                        "id": 1104,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/modern-interior-design-space-for-living-2022-12-16-00-50-37-utc.jpg"
+                                    }
+                                ],
+                                "thumbnail_size": "full",
+                                "open_lightbox": "yes",
+                                "image_spacing": "custom",
+                                "image_spacing_custom": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "image_border_radius": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "gallery_display_caption": "none",
+                                "gallery_columns": "4"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-gallery",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        },
+        {
+            "id": "306603de",
+            "settings": {
+                "layout": "full_width",
+                "gap": "no",
+                "animation": "fadeIn"
+            },
+            "elements": [
+                {
+                    "id": "23520632",
+                    "settings": {
+                        "_column_size": 100,
+                        "_inline_size": null
+                    },
+                    "elements": [
+                        {
+                            "id": "7066b06c",
+                            "settings": {
+                                "wp_gallery": [
+                                    {
+                                        "id": 351,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/valencia-city-of-arts-and-sciences-detail-2022-04-19-01-38-18-utc.jpg"
+                                    },
+                                    {
+                                        "id": 352,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/modern-white-kitchen-2022-09-02-04-20-10-utc.jpg"
+                                    },
+                                    {
+                                        "id": 355,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/stylish-dining-room-interior-2022-12-07-04-25-47-utc.jpg"
+                                    },
+                                    {
+                                        "id": 353,
+                                        "url": "https:\/\/elementor.altdesain.com\/archity\/wp-content\/uploads\/2023\/02\/a-conical-structure-houses-an-elevator-surrounded-2022-11-16-00-23-57-utc.jpg"
+                                    }
+                                ],
+                                "thumbnail_size": "full",
+                                "open_lightbox": "yes",
+                                "image_spacing": "custom",
+                                "image_spacing_custom": {
+                                    "unit": "px",
+                                    "size": 0,
+                                    "sizes": []
+                                },
+                                "image_border_radius": {
+                                    "unit": "px",
+                                    "top": "0",
+                                    "right": "0",
+                                    "bottom": "0",
+                                    "left": "0",
+                                    "isLinked": false
+                                },
+                                "gallery_display_caption": "none",
+                                "gallery_columns": "4"
+                            },
+                            "elements": [],
+                            "isInner": false,
+                            "widgetType": "image-gallery",
+                            "elType": "widget"
+                        }
+                    ],
+                    "isInner": false,
+                    "elType": "column"
+                }
+            ],
+            "isInner": false,
+            "elType": "section"
+        }
+    ]
+}
